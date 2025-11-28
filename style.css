@@ -5,13 +5,20 @@
 }
 body{
   font-family: system-ui, -apple-system, sans-serif;
-  background: linear-gradient(180deg,#f6f7fb,#eef2f7);
+  background: linear-gradient(180deg,#00010D,#30588C);
   margin: 0;
+  text-align: center;
   padding: 2rem;
   color: #111;
 }
 
-h1{ margin: 0 0 1rem 0; font-size: 1.6rem; }
+.logo{
+width: 100dvh;
+margin: 0 auto;
+}
+
+
+h1{ margin: 0 0 1rem 0; color: #cfa678; text-align: center;}
 
 .grid{
   display: grid;
